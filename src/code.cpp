@@ -291,6 +291,7 @@ int LinkedList::printList() {
         } else if (std::holds_alternative<std::string>(temp->value)) {
             std::cout << std::get<std::string>(temp->value);
         }
+        temp = temp->nextPtr;
     }
     // TODO: Iterate through list and print each variant value to std::cout
     // Use std::holds_alternative or std::get

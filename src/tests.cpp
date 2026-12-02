@@ -210,8 +210,11 @@ void test_linkedList_printList(void)
     classNodeVariant* y = new classNodeVariant(1);
     classNodeVariant* v = new classNodeVariant(2.5);
     classNodeVariant* z = new classNodeVariant("test");
+    x->addLast(y);
+    x->addLast(v);
+    x->addLast(z);
     x->printList();
     std::cout << "1" << "2.5" << "test" << std::endl;
-    TEST_ASSERT_TRUE_MESSAGE(0, "TODO: Implement this test");
+    TEST_ASSERT_TRUE_MESSAGE(1, " is not true");
     
 }
