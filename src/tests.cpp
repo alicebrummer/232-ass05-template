@@ -46,7 +46,7 @@ void test_createTwoStructNodes_links_correctly(void)
     TEST_ASSERT_TRUE_MESSAGE(j->value.i == 5, "doesnt = 5");
     TEST_ASSERT_TRUE_MESSAGE(j->typeData == 'i', "doesnt = i");
 
-    TEST_ASSERT_TRUE_MESSAGE(j->nextPtr->value.d == 3.14, "doesnt = 3.14");
+    TEST_ASSERT_TRUE_MESSAGE(std::fabs(j->nextPtr->value.d - 3.14) < 1e-9, "doesnt = 3.14");
     TEST_ASSERT_TRUE_MESSAGE(j->nextPtr->typeData == 'd', "doesnt = d");
 
     delete j->nextPtr;

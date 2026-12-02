@@ -24,14 +24,23 @@ std::string printLegacyData(LegacyData data, char type)
 {
     std::string result = "unknown";
 
-    if(type == 'i')
-        result = std::format("{}", data.i );
-    if(type == 'd')
-        result = std::format("{}", data.d );
-    if(type == 'c')
-        if(data.cPtr != NULL)
-        result = std::format("{}", data.cPtr );
-            
+    if(type == 'i'){
+         result = std::format("{}", data.i );
+    }
+       
+    if(type == 'd'){
+         result = std::format("{}", data.d );
+    }
+       
+    if(type == 'c'){
+        if(data.cPtr != NULL){
+            result = std::format("{}", data.cPtr );
+        }
+        else{
+            result = "nullptr";
+        }
+    }
+        
     return result;
 }
 
